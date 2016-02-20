@@ -6,3 +6,7 @@
 [Gulp.js Build System Tutorial [list]](https://www.youtube.com/watch?v=LmdT2zhFmn4&list=PLv1YUP7gO_viROuRcGsDCNM-FUVgMYb_G)
 
 [Gulp - The Basics](https://www.youtube.com/watch?v=dwSLFai8ovQ)
+
+
+### Useful resources
+[Ryan Dahl: Original Node.js presentation](https://www.youtube.com/watch?v=ztspvPYybIY)
