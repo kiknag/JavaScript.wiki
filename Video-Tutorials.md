@@ -7,6 +7,7 @@
 
 [Gulp - The Basics](https://www.youtube.com/watch?v=dwSLFai8ovQ)
 
+[JavaScript: Understanding the Weird Parts - The First 3.5 Hours](https://www.youtube.com/watch?v=Bv_5Zv5c-Ts)
 
 ### Useful resources
 [Ryan Dahl: Original Node.js presentation](https://www.youtube.com/watch?v=ztspvPYybIY)
