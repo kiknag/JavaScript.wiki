@@ -1,7 +1,5 @@
-**Pluralsight articles - JS**
 
-http://tutorials.pluralsight.com/
+[Pluralsight articles - JS](http://tutorials.pluralsight.com/)
 
-**What Exactly Is A First Class Function - And Why You Should Care**
+[What Exactly Is A First Class Function - And Why You Should Care](http://www.i-programmer.info/programming/theory/5933-what-exactly-is-a-first-class-function-and-why-you-should-care.html)
 
-http://www.i-programmer.info/programming/theory/5933-what-exactly-is-a-first-class-function-and-why-you-should-care.html
