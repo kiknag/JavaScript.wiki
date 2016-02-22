@@ -8,4 +8,4 @@ Example:
 
 Convert 20 degrees Celsius to degrees Fahrenheit:
 
-T(°F) = 20°C × 9/5 + 32 = 68 °F
+```T(°F) = 20°C × 9/5 + 32 = 68 °F```
