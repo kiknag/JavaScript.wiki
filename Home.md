@@ -11,9 +11,3 @@ You don't know JS (book series)
 
 JavaScript design patterns
 * https://addyosmani.com/resources/essentialjsdesignpatterns/book/
-
-
-### Articles: 
-
-What Exactly Is A First Class Function - And Why You Should Care
-http://www.i-programmer.info/programming/theory/5933-what-exactly-is-a-first-class-function-and-why-you-should-care.html
