@@ -5,3 +5,5 @@
 
 **[Equality comparisons and sameness - MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)**
 
+**[Planning your app - MDN](https://developer.mozilla.org/en-US/Apps/Design/Planning/Planning_your_app)**
+
