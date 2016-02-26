@@ -7,3 +7,6 @@
 
 **[Planning your app - MDN](https://developer.mozilla.org/en-US/Apps/Design/Planning/Planning_your_app)**
 
+
+### General: Coding and Motivation
+https://medium.com/@joyceakiko/how-to-rapidly-progress-when-learning-to-code-80c40d39eae1#.r553haqp0
