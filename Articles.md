@@ -9,4 +9,5 @@
 
 
 ### General: Coding and Motivation
-https://medium.com/@joyceakiko/how-to-rapidly-progress-when-learning-to-code-80c40d39eae1#.r553haqp0
+
+**[How To Rapidly Progress When Learning To Code](https://medium.com/@joyceakiko/how-to-rapidly-progress-when-learning-to-code-80c40d39eae1#.r553haqp0)**
