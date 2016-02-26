@@ -11,3 +11,5 @@
 ### General: Coding and Motivation
 
 **[How To Rapidly Progress When Learning To Code](https://medium.com/@joyceakiko/how-to-rapidly-progress-when-learning-to-code-80c40d39eae1#.r553haqp0)**
+
+**[How do I explain to non-programmers how complex, time-consuming, and error-prone software development is?](http://qr.ae/RUoWs2)**
