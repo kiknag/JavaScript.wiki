@@ -1,14 +1,14 @@
-
-**[Pluralsight articles - JS](http://tutorials.pluralsight.com/)**
+### JavaScript
 
 **[What Exactly Is A First Class Function - And Why You Should Care](http://www.i-programmer.info/programming/theory/5933-what-exactly-is-a-first-class-function-and-why-you-should-care.html)**
 
 **[Equality comparisons and sameness - MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)**
 
+### General: Coding and Motivation
+
 **[Planning your app - MDN](https://developer.mozilla.org/en-US/Apps/Design/Planning/Planning_your_app)**
 
-
-### General: Coding and Motivation
+**[Pluralsight articles - JS](http://tutorials.pluralsight.com/)**
 
 **[How To Rapidly Progress When Learning To Code](https://medium.com/@joyceakiko/how-to-rapidly-progress-when-learning-to-code-80c40d39eae1#.r553haqp0)**
 
