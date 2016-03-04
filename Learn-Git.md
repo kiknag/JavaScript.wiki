@@ -1,0 +1,1 @@
+**[Git-it Nodeschool workshop](http://jlord.us/git-it/)**
