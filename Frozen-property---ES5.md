@@ -11,11 +11,10 @@ Object.defineProperty(obj, 'cannotBeDeleted', {
   value : 456,
   configurable : false //Doesn't allows you to make future changes, it's frozen
 });
+```
 
-// Test
 > delete obj.canBeDeleted
 **true**
 
 > delete obj.cannotBeDeleted
 **false**
-```
