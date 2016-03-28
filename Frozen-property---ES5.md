@@ -13,8 +13,8 @@ Object.defineProperty(obj, 'cannotBeDeleted', {
 });
 ```
 
-> delete obj.canBeDeleted
+>delete obj.canBeDeleted
 **true**
 
-> delete obj.cannotBeDeleted
+>delete obj.cannotBeDeleted
 **false**
