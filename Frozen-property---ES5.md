@@ -15,8 +15,8 @@ Object.defineProperty(obj, 'cannotBeDeleted', {
 
 ```
 > delete obj.canBeDeleted
-**true**
+true
 
 > delete obj.cannotBeDeleted
-**false**
+false
 ```
