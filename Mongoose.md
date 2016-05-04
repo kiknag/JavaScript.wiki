@@ -1,4 +1,4 @@
-# Defining Schema
+## Defining Schema
 ```javascript
 const mongoose = require('mongoose');
 
@@ -18,5 +18,37 @@ module.exports = new mongoose.Schema({
 		type: Number,
 		default: 0
 	}
+});
+```
+
+## Connecting Mongodb with Mongoose
+```javascript
+const mongoose = require('mongoose');
+var schema = require('./schema');
+
+mongoose.connect('mongodb://localhost:27017/test');
+
+//Parameters are: model name, schema, collection name
+var User = mongoose.model('User', schema, 'users');
+
+var user = new User({
+	name: 'George Kiknadze',
+	email: 'g.kiknadze@hotmail.com'
+});
+
+user.save(function(err) {
+	if(err) {
+		console.log(err);
+		process.exit(1);
+	}
+
+	User.find({email: 'g.kiknadze@hotmail.com'}, function(err, docs) {
+		if(err) {
+			console.log(err);
+			process.exit(1);
+		}
+		console.log(require('util').inspect(docs));
+		process.exit(0);
+	});
 });
 ```
