@@ -5,7 +5,7 @@ Introduction to MongoDB using the MEAN Stack (EDX & Mongo University)
 [Enroll now](https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x)
 
 ***
-M101JS: MongoDB for Node.js Developers
+M101JS: MongoDB for Node.js Developers (Mongo University)
 
 **Price:** Free
 
