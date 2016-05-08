@@ -1,0 +1,1 @@
+![sass](http://blog.teamtreehouse.com/wp-content/uploads/2014/01/sass-monster.png)
