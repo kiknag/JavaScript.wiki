@@ -1,3 +1,4 @@
+![mongoose](http://2.bp.blogspot.com/-EJti66jdidA/U1e6M_j2XsI/AAAAAAAAA2Y/j9lrNECjEqA/s1600/title.png)
 ## Defining Schema
 ```javascript
 const mongoose = require('mongoose');
