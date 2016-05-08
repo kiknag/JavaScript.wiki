@@ -1,6 +1,4 @@
 # JS Resources - Articles, Useful links and lot more.
-## JavaScript bible
-
 ![JavaScript logo](http://cdn.tutorialzine.com/wp-content/uploads/2015/12/javascript.png)
 
 * [Articles](https://github.com/kiknag/JavaScript/wiki/Articles)
