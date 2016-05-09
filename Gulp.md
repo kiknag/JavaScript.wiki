@@ -2,3 +2,8 @@
 # Gulp - Task Runner
 
 **CLI flags:** https://github.com/gulpjs/gulp/blob/master/docs/CLI.md
+
+***
+
+[Use Gulp to inject text into a file](https://github.com/klei/gulp-inject)
+[Use Gulp to serve your app in development with browser sync](https://www.browsersync.io/docs/gulp/)
