@@ -1,4 +1,4 @@
-Binary to String
+### Binary to String
 ```javascript
 
 function binaryAgent(str) {
@@ -21,7 +21,7 @@ binaryAgent("01000001 01110010 01100101 01101110 00100111 01110100 00100000 0110
 
 ```
 
-# Spinal Tap Case
+### Spinal Tap Case
 
 ```javascript
 
